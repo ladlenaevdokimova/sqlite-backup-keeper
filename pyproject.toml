@@ -1,0 +1,14 @@
+[project]
+name = "sqlite-backup-keeper"
+version = "0.1.0"
+description = "Backup a live SQLite database with integrity checks and retention."
+authors = [{ name = "Lukas Vogel" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+sqlitebackup = "sqlitebackup:main"
+
+[tool.setuptools]
+py-modules = ["sqlitebackup"]
